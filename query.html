@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f4f3ee" />
+  <meta name="description" content="Send a project query to CodeWave Technologies." />
+  <title>Send a Query — CodeWave Technologies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="query-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="CodeWave Technologies home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>codewave<span class="brand-light"> technologies</span></span></a>
+    <a class="query-back" href="index.html">← Back to home</a>
+  </header>
+  <main class="query-main">
+    <div class="query-intro"><div class="eyebrow"><span class="status-dot"></span> START A CONVERSATION</div><h1>Tell us what<br />you’re <em>thinking.</em></h1><p>Share a few details and Meet will be in touch. We usually reply within two business days.</p></div>
+    <form class="query-form" id="query-form">
+      <label for="client-name">Your name <span>*</span></label>
+      <input id="client-name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required />
+      <label for="client-phone">Contact number <span>*</span></label>
+      <input id="client-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="Include your country code" required />
+      <label for="client-query">What’s your query? <span>*</span></label>
+      <textarea id="client-query" name="query" rows="5" placeholder="Tell us a little about what you need..." required></textarea>
+      <button class="button button-dark query-submit" type="submit">Send your query <span>↗</span></button>
+      <p class="query-note">Your query will be sent to <a href="mailto:meetsharma1569@gmail.com">Meet Sharma</a> by email. Form submissions are processed by FormSubmit.</p>
+      <p class="query-status" id="query-status" aria-live="polite"></p>
+    </form>
+  </main>
+  <footer class="query-footer"><span>CODEWAVE TECHNOLOGIES · BENGALURU + BARAN</span><a href="mailto:meetsharma1569@gmail.com">MEET SHARMA ↗</a></footer>
+  <script src="query.js"></script>
+</body>
+</html>
